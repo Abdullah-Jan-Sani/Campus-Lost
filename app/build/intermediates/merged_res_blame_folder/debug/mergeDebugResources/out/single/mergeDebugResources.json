@@ -1,0 +1,66 @@
+[
+    {
+        "merged": "com.example.campusfind.app-debug-32:/drawable_ic_add.xml.flat",
+        "source": "com.example.campusfind.app-main-34:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "com.example.campusfind.app-debug-32:/drawable_ic_share.xml.flat",
+        "source": "com.example.campusfind.app-main-34:/drawable/ic_share.xml"
+    },
+    {
+        "merged": "com.example.campusfind.app-debug-32:/drawable_ic_location.xml.flat",
+        "source": "com.example.campusfind.app-main-34:/drawable/ic_location.xml"
+    },
+    {
+        "merged": "com.example.campusfind.app-debug-32:/layout_item_campus_post.xml.flat",
+        "source": "com.example.campusfind.app-main-34:/layout/item_campus_post.xml"
+    },
+    {
+        "merged": "com.example.campusfind.app-debug-32:/drawable_ic_search_box.xml.flat",
+        "source": "com.example.campusfind.app-main-34:/drawable/ic_search_box.xml"
+    },
+    {
+        "merged": "com.example.campusfind.app-debug-32:/drawable_ic_person.xml.flat",
+        "source": "com.example.campusfind.app-main-34:/drawable/ic_person.xml"
+    },
+    {
+        "merged": "com.example.campusfind.app-debug-32:/layout_activity_item_detail.xml.flat",
+        "source": "com.example.campusfind.app-main-34:/layout/activity_item_detail.xml"
+    },
+    {
+        "merged": "com.example.campusfind.app-debug-32:/drawable_ic_delete.xml.flat",
+        "source": "com.example.campusfind.app-main-34:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "com.example.campusfind.app-debug-32:/drawable_ic_dark_mode.xml.flat",
+        "source": "com.example.campusfind.app-main-34:/drawable/ic_dark_mode.xml"
+    },
+    {
+        "merged": "com.example.campusfind.app-debug-32:/drawable_ic_back.xml.flat",
+        "source": "com.example.campusfind.app-main-34:/drawable/ic_back.xml"
+    },
+    {
+        "merged": "com.example.campusfind.app-debug-32:/drawable_ic_edit.xml.flat",
+        "source": "com.example.campusfind.app-main-34:/drawable/ic_edit.xml"
+    },
+    {
+        "merged": "com.example.campusfind.app-debug-32:/drawable_ic_camera.xml.flat",
+        "source": "com.example.campusfind.app-main-34:/drawable/ic_camera.xml"
+    },
+    {
+        "merged": "com.example.campusfind.app-debug-32:/drawable_ic_search.xml.flat",
+        "source": "com.example.campusfind.app-main-34:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "com.example.campusfind.app-debug-32:/layout_activity_main.xml.flat",
+        "source": "com.example.campusfind.app-main-34:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.campusfind.app-debug-32:/layout_activity_post_item.xml.flat",
+        "source": "com.example.campusfind.app-main-34:/layout/activity_post_item.xml"
+    },
+    {
+        "merged": "com.example.campusfind.app-debug-32:/layout_activity_my_posts.xml.flat",
+        "source": "com.example.campusfind.app-main-34:/layout/activity_my_posts.xml"
+    }
+]

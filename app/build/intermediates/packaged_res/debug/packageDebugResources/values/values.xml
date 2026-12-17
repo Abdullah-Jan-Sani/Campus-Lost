@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="item_categories">
+        <item>ID Card</item>
+        <item>Electronics</item>
+        <item>Keys</item>
+        <item>Wallet</item>
+        <item>Books &amp; Study</item>
+        <item>Clothing</item>
+        <item>Other</item>
+    </string-array>
+    <color name="bg_screen">#F5F6FA</color>
+    <color name="danger">#C62828</color>
+    <color name="photo_bg">#E8EAF6</color>
+    <color name="primary">#3949AB</color>
+    <color name="primary_dark">#283593</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="text_primary">#1A1C1E</color>
+    <color name="text_secondary">#5F6368</color>
+    <string name="app_name">CampusFind</string>
+    <string name="attach_gps">Attach Current GPS Location</string>
+    <string name="back">Back</string>
+    <string name="call">Call</string>
+    <string name="category">Category</string>
+    <string name="clear_claimed">Remove Claimed Items</string>
+    <string name="contact">Contact Info</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="delete">Delete</string>
+    <string name="description">Description</string>
+    <string name="edit">Edit</string>
+    <string name="edit_post">Edit Post</string>
+    <string name="empty_feed">No matching items.\nTap + to post a lost or found item.</string>
+    <string name="empty_my_posts">You haven\'t posted any items yet.</string>
+    <string name="feed_subtitle">Campus Lost &amp; Found Board</string>
+    <string name="gallery">Gallery</string>
+    <string name="hint_contact">Phone Number</string>
+    <string name="hint_description">Color, brand, or extra details</string>
+    <string name="hint_item_title">Item Name (e.g., Student ID, Charger)</string>
+    <string name="hint_location">Where was it lost/found?</string>
+    <string name="hint_search">Search ID card, keys, location…</string>
+    <string name="item_details">Item Details</string>
+    <string name="item_photo">Item Photo</string>
+    <string name="location">Campus Location</string>
+    <string name="my_posts">My Posts</string>
+    <string name="post_item">Post Item</string>
+    <string name="share">Share</string>
+    <string name="submit_post">Publish to Board</string>
+    <string name="take_photo">Camera Photo</string>
+    <string name="update_post">Update Post</string>
+    <style name="Theme.CampusFind" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_dark</item>
+        <item name="colorSecondary">@color/primary</item>
+        <item name="android:statusBarColor">@color/primary_dark</item>
+    </style>
+</resources>
